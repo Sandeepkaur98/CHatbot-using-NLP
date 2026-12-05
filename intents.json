@@ -2,26 +2,326 @@
   "intents": [
     {
       "tag": "greeting",
-      "patterns": ["Hello", "Hi", "Hey", "Good morning", "Good evening"],
-      "responses": ["Hello! How can I help you?", "Hi there!"]
+      "patterns": [
+        "Hello",
+        "Hi",
+        "Hey",
+        "Hey there",
+        "Hi there",
+        "Hello there",
+        "Hi chatbot",
+        "Hello bot",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Greetings",
+        "Is anyone there?",
+        "Hello, I need help",
+        "Hi, I have a question",
+        "Hey, can you help me?"
+      ],
+      "responses": [
+        "Hello! Welcome to the College Helpdesk Assistant. How can I help you today?",
+        "Hi there! Ask me anything about admissions, fees, scholarships, courses, exams, hostel, library, or placements.",
+        "Greetings! I'm here to help answer your college queries."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "Bye bye",
+        "See you later",
+        "See you soon",
+        "Talk to you later",
+        "Have a nice day",
+        "Have a good day",
+        "Quit",
+        "Exit",
+        "Catch you later",
+        "I am done",
+        "Nothing else, bye",
+        "That is all for now",
+        "Okay bye"
+      ],
+      "responses": [
+        "Goodbye! Feel free to come back anytime you have more college questions.",
+        "See you later! Wishing you all the best with your studies.",
+        "Take care! Reach out again if you need any further assistance."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "Thank you so much",
+        "Thank you very much",
+        "Thanks a lot",
+        "That was helpful",
+        "Very helpful, thanks",
+        "Appreciate the help",
+        "Thanks for the info",
+        "Thanks for helping",
+        "Much appreciated",
+        "Great, thank you",
+        "Awesome thanks",
+        "Thank you for the details"
+      ],
+      "responses": [
+        "You're welcome! Let me know if there's anything else I can assist you with.",
+        "Glad I could help! Feel free to ask more questions anytime.",
+        "Happy to help!"
+      ]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": [
+        "Who are you?",
+        "What are you?",
+        "What can you do?",
+        "How can you help me?",
+        "Are you a bot?",
+        "Are you a chatbot?",
+        "Tell me about yourself",
+        "What topics do you cover?",
+        "What questions can I ask you?",
+        "What can I ask this chatbot?",
+        "Help me understand your features",
+        "What is this chatbot?",
+        "What do you know about?",
+        "Introduce yourself"
+      ],
+      "responses": [
+        "I am an NLP-powered College Query Assistant built with NLTK, TF-IDF vectorization, and a Multinomial Naive Bayes classifier. I can answer questions about admissions, fees, scholarships, courses, exams, library, hostel, placements, campus timings, and contact details."
+      ]
+    },
+    {
+      "tag": "admission",
+      "patterns": [
+        "How to apply for admission?",
+        "What is the admission process?",
+        "Procedure for admission",
+        "How do I get admission in this college?",
+        "When do admissions open?",
+        "What are the admission eligibility criteria?",
+        "How to fill the admission form?",
+        "Is there an entrance exam for admission?",
+        "Documents required for admission",
+        "Where is the online admission portal?",
+        "Last date to apply for admission",
+        "How can I register for admission?",
+        "Tell me about college admission",
+        "Steps for new student admission",
+        "Admission application deadline",
+        "How to submit admission application?"
+      ],
+      "responses": [
+        "Admissions are conducted online through the official College Admission Portal. Applicants must submit their academic transcripts, ID proof, entrance test scorecard (if applicable), and complete document verification before the deadline.",
+        "To apply, visit the Admissions section on the official college website, create an applicant account, upload your required documents, and pay the application processing fee."
+      ]
     },
     {
       "tag": "fees",
       "patterns": [
         "What is the fee structure?",
-        "Tell me about fees",
-        "How much is the college fee?"
+        "Tell me about college fees",
+        "How much is the college fee?",
+        "What is the annual tuition fee?",
+        "How can I pay semester fees?",
+        "Is online fee payment available?",
+        "What is the fee for BTech programs?",
+        "Are there installment options for fees?",
+        "When is the last date for fee payment?",
+        "What is the late fee penalty?",
+        "Can I pay tuition fee via UPI or net banking?",
+        "Where can I download my fee receipt?",
+        "Semester fee payment details",
+        "How much is the tuition fee per year?",
+        "Fee structure for undergraduate courses",
+        "College fee payment portal"
       ],
-      "responses": ["You can check the fee structure on the official college website."]
+      "responses": [
+        "Detailed program-wise tuition and semester fee schedules are published on the Accounts & Fee Portal. Payments can be made online via net banking, UPI, or debit/credit card, and receipts can be downloaded immediately after payment.",
+        "Tuition fees vary by program and academic year. Please check the official Fee Structure page on the student portal or contact the Accounts Office for installment and deadline details."
+      ]
     },
     {
-      "tag": "admission",
+      "tag": "scholarships",
       "patterns": [
-        "How to apply?",
-        "Admission process",
-        "Procedure for admission"
+        "Are scholarships available?",
+        "How to apply for a scholarship?",
+        "What financial aid and scholarship options exist?",
+        "Tell me about merit scholarships",
+        "Is there any scholarship or fee waiver for toppers?",
+        "Government scholarship eligibility",
+        "Can I get a scholarship or grant?",
+        "Scholarship application deadline and documents",
+        "Who is eligible for a scholarship?",
+        "Merit scholarship discount on tuition",
+        "Need based scholarship details",
+        "How do I get financial aid or scholarship?",
+        "Scholarship schemes for students",
+        "Tell me about student scholarship programs"
       ],
-      "responses": ["You can apply through the online admission portal."]
+      "responses": [
+        "Yes! The college offers merit-based scholarships, need-based fee waivers, and facilitates state/central government scholarship schemes. Eligible students can apply through the Financial Aid & Scholarship cell with income and academic certificates."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "What courses are offered?",
+        "List of courses and departments",
+        "Which degree courses do you have?",
+        "Do you offer Computer Science or AI courses?",
+        "Tell me about undergraduate and postgraduate courses",
+        "What course specializations are available?",
+        "Course syllabus and curriculum details",
+        "Duration of degree courses",
+        "Are MBA or MCA courses offered?",
+        "Where can I find the course syllabus?",
+        "What engineering branches and courses exist?",
+        "Tell me about the BTech and BCA courses",
+        "Which academic programs and courses are available?",
+        "List all branches and departments offered"
+      ],
+      "responses": [
+        "The college offers undergraduate and postgraduate programs across Computer Science & Engineering, Artificial Intelligence & Data Science, Electronics, Mechanical, Civil, Management (BBA/MBA), and Computer Applications (BCA/MCA). Detailed syllabi are available under the Academics section."
+      ]
+    },
+    {
+      "tag": "exams",
+      "patterns": [
+        "When are semester exams?",
+        "Exam timetable and schedule",
+        "How to download exam admit card?",
+        "Where are exam results declared?",
+        "What is the exam passing criteria?",
+        "Minimum attendance required for exams",
+        "How to apply for exam revaluation or rechecking?",
+        "Supplementary or backlog exam rules",
+        "Internal assessment and practical exam dates",
+        "When will the exam result be published?",
+        "End semester exam dates",
+        "Exam hall ticket download link",
+        "Tell me about semester examination rules",
+        "How are exam grades calculated?"
+      ],
+      "responses": [
+        "Semester exam timetables, hall tickets (admit cards), and results are published on the Examination Portal. Students must maintain at least 75% attendance to appear for end-semester examinations."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "What are the library timings?",
+        "How many books can I borrow from the library?",
+        "Library membership and ID card",
+        "Do you have e-books and journals in the library?",
+        "Where is the central library located?",
+        "How long can I keep a library book?",
+        "Fine for late library book return",
+        "Is Wi-Fi available in the library?",
+        "Can I access IEEE or Springer journals in library?",
+        "Library reading room hours during exams",
+        "How to issue books from the library?",
+        "Tell me about central library facilities",
+        "Is the library open on weekends?",
+        "Library book borrowing rules"
+      ],
+      "responses": [
+        "The Central Library is open Monday to Saturday from 8:30 AM to 8:00 PM (extended to 10:00 PM during exams). Students can borrow up to 4 books for 14 days and access digital journals like IEEE and Springer via campus Wi-Fi."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "Is hostel facility available?",
+        "How to apply for college hostel?",
+        "What are the hostel fees?",
+        "Tell me about hostel rooms and mess food",
+        "Are boys and girls hostels separate?",
+        "Hostel curfew and rules",
+        "Is Wi-Fi and laundry available in hostel?",
+        "Hostel accommodation for outstation students",
+        "Hostel room allotment process",
+        "Does the hostel provide AC or non-AC rooms?",
+        "Hostel mess dining menu and facilities",
+        "How do I book a hostel room?",
+        "Tell me about campus hostel life",
+        "Security and facilities in the hostel"
+      ],
+      "responses": [
+        "Separate on-campus hostels for boys and girls are available with single, twin, and triple-sharing rooms, hygienic mess dining, 24/7 security, and Wi-Fi. Outstation students can apply for hostel allotment right after admission confirmation."
+      ]
+    },
+    {
+      "tag": "placement",
+      "patterns": [
+        "How are college placements?",
+        "Which companies visit for campus placement?",
+        "Tell me about placement cell and packages",
+        "What is the highest and average placement package?",
+        "Are internships and placements provided?",
+        "Placement training and mock interviews",
+        "How to register with the placement cell?",
+        "Placement statistics for Computer Science",
+        "Placement career guidance and resume workshops",
+        "Job and placement opportunities after graduation",
+        "Top recruiters in campus placement drives",
+        "Training and placement cell details",
+        "What is the placement record of the college?",
+        "Does the college offer campus placement support?"
+      ],
+      "responses": [
+        "The Training & Placement (T&P) Cell conducts aptitude training, coding bootcamps, mock interviews, and campus drives with leading tech and core companies. Students are eligible for internships from their 6th semester and full-time placements in their final year."
+      ]
+    },
+    {
+      "tag": "timings",
+      "patterns": [
+        "What are the college timings?",
+        "When does the college campus open and close?",
+        "What are the college office hours?",
+        "Is the college open on Saturday?",
+        "College class schedule and lecture timings",
+        "Administrative office working hours",
+        "What time do college classes start?",
+        "College holiday calendar and working days",
+        "Lunch break timings at college",
+        "When is the admission office open?",
+        "Daily college schedule and timings",
+        "Working hours of college campus",
+        "What are the regular class timings?",
+        "College opening and closing time"
+      ],
+      "responses": [
+        "Regular academic classes run Monday through Friday from 9:00 AM to 4:30 PM. The Administrative and Accounts Offices operate Monday to Saturday from 9:30 AM to 5:00 PM (closed on public holidays)."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "How can I contact the college?",
+        "What is the college phone number?",
+        "Give me the college contact email address",
+        "Where is the college located?",
+        "College campus address and directions",
+        "Student helpline contact number",
+        "How to contact the admissions office?",
+        "Contact details of principal or registrar",
+        "College location map and contact info",
+        "Contact email for technical support",
+        "College helpdesk phone and email",
+        "Who do I contact for queries?",
+        "Official college contact details",
+        "Address and phone number of the college"
+      ],
+      "responses": [
+        "You can reach the College Helpdesk at helpdesk@college.edu or call +91-11-2345-6789 during office hours (9:30 AM - 5:00 PM). Visit the Contact Us page on the official website for campus directions and department extensions."
+      ]
     }
   ]
 }

@@ -1,0 +1,123 @@
+{
+  "trained_at_utc": "2026-12-05T16:53:56.343905+00:00",
+  "num_intents": 14,
+  "num_patterns": 203,
+  "vocab_size": 304,
+  "best_params": {
+    "ngram_range": [
+      1,
+      1
+    ],
+    "alpha": 1.0,
+    "sublinear_tf": true
+  },
+  "cv_folds": 5,
+  "cv_accuracy_mean": 0.827560975609756,
+  "cv_accuracy_std": 0.05608881161886193,
+  "cv_macro_f1_mean": 0.824526901669759,
+  "holdout_accuracy": 0.8292682926829268,
+  "holdout_macro_f1": 0.8200680272108843,
+  "holdout_weighted_f1": 0.8156794425087108,
+  "classification_report": {
+    "admission": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1-score": 0.75,
+      "support": 3.0
+    },
+    "bot_identity": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 3.0
+    },
+    "contact": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.5,
+      "support": 3.0
+    },
+    "courses": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "exams": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "fees": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 3.0
+    },
+    "goodbye": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.5,
+      "support": 3.0
+    },
+    "greeting": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "hostel": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "library": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "placement": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "scholarships": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "thanks": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "timings": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1-score": 0.75,
+      "support": 3.0
+    },
+    "accuracy": 0.8292682926829268,
+    "macro avg": {
+      "precision": 0.8833333333333332,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8200680272108843,
+      "support": 41.0
+    },
+    "weighted avg": {
+      "precision": 0.8804878048780487,
+      "recall": 0.8292682926829268,
+      "f1-score": 0.8156794425087108,
+      "support": 41.0
+    }
+  },
+  "model_path": "model.pkl",
+  "vectorizer_path": "vectorizer.pkl",
+  "metrics_path": "artifacts\\metrics.json"
+}
