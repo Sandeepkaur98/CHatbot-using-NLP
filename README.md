@@ -95,3 +95,7 @@ curl -X POST "http://127.0.0.1:8000/chat" ^
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
