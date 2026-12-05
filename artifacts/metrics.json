@@ -1,8 +1,8 @@
 {
-  "trained_at_utc": "2026-12-05T16:53:56.343905+00:00",
+  "trained_at_utc": "2026-12-05T17:06:40.232900+00:00",
   "num_intents": 14,
   "num_patterns": 203,
-  "vocab_size": 304,
+  "vocab_size": 279,
   "best_params": {
     "ngram_range": [
       1,
@@ -12,12 +12,12 @@
     "sublinear_tf": true
   },
   "cv_folds": 5,
-  "cv_accuracy_mean": 0.827560975609756,
-  "cv_accuracy_std": 0.05608881161886193,
-  "cv_macro_f1_mean": 0.824526901669759,
+  "cv_accuracy_mean": 0.8626829268292683,
+  "cv_accuracy_std": 0.0876204024168496,
+  "cv_macro_f1_mean": 0.8579478458049886,
   "holdout_accuracy": 0.8292682926829268,
-  "holdout_macro_f1": 0.8200680272108843,
-  "holdout_weighted_f1": 0.8156794425087108,
+  "holdout_macro_f1": 0.8253401360544218,
+  "holdout_weighted_f1": 0.8210801393728222,
   "classification_report": {
     "admission": {
       "precision": 0.6,
@@ -33,14 +33,14 @@
     },
     "contact": {
       "precision": 1.0,
-      "recall": 0.3333333333333333,
-      "f1-score": 0.5,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
       "support": 3.0
     },
     "courses": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
       "support": 3.0
     },
     "exams": {
@@ -50,9 +50,9 @@
       "support": 2.0
     },
     "fees": {
-      "precision": 0.75,
-      "recall": 1.0,
-      "f1-score": 0.8571428571428571,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
       "support": 3.0
     },
     "goodbye": {
@@ -62,27 +62,27 @@
       "support": 3.0
     },
     "greeting": {
-      "precision": 1.0,
-      "recall": 0.6666666666666666,
-      "f1-score": 0.8,
-      "support": 3.0
-    },
-    "hostel": {
-      "precision": 1.0,
-      "recall": 0.6666666666666666,
-      "f1-score": 0.8,
-      "support": 3.0
-    },
-    "library": {
       "precision": 0.6666666666666666,
       "recall": 0.6666666666666666,
       "f1-score": 0.6666666666666666,
       "support": 3.0
     },
-    "placement": {
+    "hostel": {
       "precision": 1.0,
       "recall": 1.0,
       "f1-score": 1.0,
+      "support": 3.0
+    },
+    "library": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "placement": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
       "support": 3.0
     },
     "scholarships": {
@@ -98,22 +98,22 @@
       "support": 3.0
     },
     "timings": {
-      "precision": 0.6,
+      "precision": 0.75,
       "recall": 1.0,
-      "f1-score": 0.75,
+      "f1-score": 0.8571428571428571,
       "support": 3.0
     },
     "accuracy": 0.8292682926829268,
     "macro avg": {
-      "precision": 0.8833333333333332,
+      "precision": 0.8702380952380953,
       "recall": 0.8333333333333334,
-      "f1-score": 0.8200680272108843,
+      "f1-score": 0.8253401360544218,
       "support": 41.0
     },
     "weighted avg": {
-      "precision": 0.8804878048780487,
+      "precision": 0.8670731707317072,
       "recall": 0.8292682926829268,
-      "f1-score": 0.8156794425087108,
+      "f1-score": 0.8210801393728222,
       "support": 41.0
     }
   },

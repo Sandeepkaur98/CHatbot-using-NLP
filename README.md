@@ -9,7 +9,7 @@ flowchart LR
     U[User Query] --> P[NLTK TextPreprocessor<br/>Normalize · Tokenize · WordNet Lemmatize]
     P --> V[TfidfVectorizer<br/>Sublinear TF-IDF Features]
     V --> M[MultinomialNB Classifier<br/>Intent & Class Probabilities]
-    M --> T{Confidence >= 0.22<br/>& Non-Zero Vector?}
+    M --> T{Confidence >= 0.16<br/>& Non-Zero Vector?}
     T -- Yes --> R[Matched Intent Response]
     T -- No --> F[Safe Fallback Response]
 ```
@@ -19,7 +19,7 @@ flowchart LR
 - **Real ML Pipeline End-to-End**: Both training (`train.py`) and live inference (`app.py`, `api.py`) share the exact same `TextPreprocessor` + `TfidfVectorizer` + `MultinomialNB` pipeline (`src/college_chatbot/`).
 - **NLTK Text Preprocessing**: Lowercasing, punctuation normalization, Punkt word tokenization, and WordNet lemmatization with safe offline/fallback handling.
 - **TF-IDF & Multinomial Naive Bayes**: Uses `TfidfVectorizer` (`sublinear_tf=True`) and `MultinomialNB` with stratified k-fold cross-validation hyperparameter tuning (`ngram_range`, `alpha`).
-- **Confidence Calibration & OOV Guard**: Zero-vector detection for out-of-vocabulary inputs and a configurable probability threshold (`0.22` default) prevent forced misclassifications on unrelated queries.
+- **Confidence Calibration & OOV Guard**: Zero-vector detection for out-of-vocabulary inputs and a configurable probability threshold (`0.16` default) prevent forced misclassifications on unrelated queries.
 - **Dual Delivery Interfaces**:
   - **Streamlit Chat App** (`app.py`): Interactive chat UI with live confidence breakdown, preprocessed token inspection, and sample query triggers.
   - **FastAPI Microservice** (`api.py`): Typed REST endpoints (`/health`, `/intents`, `/metrics`, `/chat`) with Pydantic request/response validation.
@@ -61,14 +61,14 @@ pip install -r requirements.txt
 python train.py
 ```
 
-Latest evaluation results on the 14-intent college dataset (`203` patterns, `304` TF-IDF features):
+Latest evaluation results on the 14-intent college dataset (`203` patterns, `279` TF-IDF features):
 
 | Metric | Score |
 | :--- | :--- |
-| 5-Fold Stratified CV Accuracy | `82.76%` (+/- `5.61%`) |
-| 5-Fold Stratified CV Macro F1 | `0.8245` |
+| 5-Fold Stratified CV Accuracy | `86.27%` (+/- `8.76%`) |
+| 5-Fold Stratified CV Macro F1 | `0.8579` |
 | Holdout Test Accuracy (20% split) | `82.93%` |
-| Holdout Test Macro F1 | `0.8201` |
+| Holdout Test Macro F1 | `0.8253` |
 
 ### 3. Run the Streamlit Chatbot UI
 

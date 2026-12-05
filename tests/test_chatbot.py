@@ -19,7 +19,7 @@ if str(SRC_DIR) not in sys.path:
 
 from api import app as fastapi_app
 from college_chatbot.data import load_intents
-from college_chatbot.model import IntentClassifier, train_and_evaluate
+from college_chatbot.model import DEFAULT_CONFIDENCE_THRESHOLD, IntentClassifier, train_and_evaluate
 from college_chatbot.preprocessing import TextPreprocessor
 
 
@@ -89,7 +89,7 @@ class TestTrainingAndInference(unittest.TestCase):
             fees_pred = classifier.predict("How much is the annual tuition fee?")
             self.assertEqual(fees_pred.intent, "fees")
             self.assertFalse(fees_pred.is_fallback)
-            self.assertGreater(fees_pred.confidence, 0.22)
+            self.assertGreater(fees_pred.confidence, DEFAULT_CONFIDENCE_THRESHOLD)
 
             admission_pred = classifier.predict("What is the admission procedure?")
             self.assertEqual(admission_pred.intent, "admission")

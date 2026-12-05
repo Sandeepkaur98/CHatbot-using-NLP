@@ -24,7 +24,7 @@ from sklearn.naive_bayes import MultinomialNB
 from .data import IntentDataset, load_intents
 from .preprocessing import TextPreprocessor
 
-DEFAULT_CONFIDENCE_THRESHOLD = 0.22
+DEFAULT_CONFIDENCE_THRESHOLD = 0.16
 
 FALLBACK_RESPONSE = (
     "I'm not fully sure I understood that query. I can help with college "
